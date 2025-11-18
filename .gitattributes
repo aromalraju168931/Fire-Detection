@@ -1,0 +1,2 @@
+FIREPROJECT.rar filter=lfs diff=lfs merge=lfs -text
+FIREPROJECT.zip filter=lfs diff=lfs merge=lfs -text
